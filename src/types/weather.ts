@@ -26,12 +26,12 @@ export type ForecastUnits = {
   temperature_2m: string
   relative_humidity_2m: string
   apparent_temperature: string
-  is_day: string
   wind_speed_10m: string
   wind_direction_10m: string
   precipitation_probability: string
-  precipitation: string
-  weather_code: string
+  is_day?: string
+  precipitation?: string
+  weather_code?: string
 }
 
 export type ForecastResponse = {

@@ -14,6 +14,7 @@ if (!app) {
 
 app.innerHTML = `
   <main class="weather-app">
+    <h1 class="app-title">Breeze</h1>
     <form class="search" id="weather-search" autocomplete="off">
       <label class="sr-only" for="city-input">Nome da cidade</label>
       <input
