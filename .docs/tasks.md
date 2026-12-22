@@ -55,40 +55,40 @@ Esta fase implementa todas as requisições externas e o fluxo geocoding → for
 
 ### Task 4 — Implementar o acesso ao Geocoding
 
-- [ ] Implementar em `src/services/openMeteo.ts` a função `searchCity(cityName)`.
-- [ ] Construir a requisição com os parâmetros definidos pelo PRD.
-- [ ] Validar o nome recebido e tratar resposta vazia, rede indisponível e JSON inválido.
+- [x] Implementar em `src/services/openMeteo.ts` a função `searchCity(cityName)`.
+- [x] Construir a requisição com os parâmetros definidos pelo PRD.
+- [x] Validar o nome recebido e tratar resposta vazia, rede indisponível e JSON inválido.
 
 **Referência no PRD:** seções 3.3 (Geocoding), 3.4 (camada de serviço) e 4.2–4.3 (validação e erros).
 
 ### Task 5 — Implementar o acesso ao Forecast
 
-- [ ] Implementar em `src/services/openMeteo.ts` a função `getWeather(latitude, longitude, timezone)`.
-- [ ] Construir a requisição com latitude, longitude, timezone e os campos `current` definidos pelo PRD.
-- [ ] Validar latitude, longitude e timezone antes de realizar a requisição.
-- [ ] Validar todos os campos obrigatórios de `current` e a disponibilidade de `current_units`.
+- [x] Implementar em `src/services/openMeteo.ts` a função `getWeather(latitude, longitude, timezone)`.
+- [x] Construir a requisição com latitude, longitude, timezone e os campos `current` definidos pelo PRD.
+- [x] Validar latitude, longitude e timezone antes de realizar a requisição.
+- [x] Validar todos os campos obrigatórios de `current` e a disponibilidade de `current_units`.
 
 **Referência no PRD:** seções 3.3 (Forecast), 3.4 (camada de serviço) e 4.2–4.3 (validação e erros).
 
 ### Task 6 — Implementar a orquestração da busca
 
-- [ ] Implementar em `src/services/openMeteo.ts` a função `searchWeather(cityName)`.
-- [ ] Executar geocoding primeiro e forecast em seguida somente quando o geocoding possuir dados válidos.
-- [ ] Combinar em um único resultado os dados da cidade e do forecast.
+- [x] Implementar em `src/services/openMeteo.ts` a função `searchWeather(cityName)`.
+- [x] Executar geocoding primeiro e forecast em seguida somente quando o geocoding possuir dados válidos.
+- [x] Combinar em um único resultado os dados da cidade e do forecast.
 
 **Referência no PRD:** seções 2.1 (fluxo principal), 3.4 (camada de serviço) e 4.1 (fluxo de dados).
 
 ### Critérios de aprovação — Fase 2
 
-- [ ] Campo vazio ou composto apenas por espaços não dispara `fetch`.
-- [ ] A URL de geocoding usa `count=1`, `language=pt` e `format=json`.
-- [ ] Nenhum resultado, resposta inválida ou erro de rede no geocoding retorna `null`.
-- [ ] Parâmetros inválidos no forecast retornam `null` sem fazer `fetch`.
-- [ ] A URL do forecast inclui todos os campos `current` exigidos pelo PRD.
-- [ ] Forecast sem `current`, incompleto, inválido ou com erro de rede retorna `null`.
-- [ ] `searchWeather` não solicita o forecast quando o geocoding falhar.
-- [ ] `searchWeather` retorna `null` quando o forecast falhar ou estiver incompleto.
-- [ ] Todo o fluxo HTTP é realizado exclusivamente pelo módulo `openMeteo.ts`.
+- [x] Campo vazio ou composto apenas por espaços não dispara `fetch`.
+- [x] A URL de geocoding usa `count=1`, `language=pt` e `format=json`.
+- [x] Nenhum resultado, resposta inválida ou erro de rede no geocoding retorna `null`.
+- [x] Parâmetros inválidos no forecast retornam `null` sem fazer `fetch`.
+- [x] A URL do forecast inclui todos os campos `current` exigidos pelo PRD.
+- [x] Forecast sem `current`, incompleto, inválido ou com erro de rede retorna `null`.
+- [x] `searchWeather` não solicita o forecast quando o geocoding falhar.
+- [x] `searchWeather` retorna `null` quando o forecast falhar ou estiver incompleto.
+- [x] Todo o fluxo HTTP é realizado exclusivamente pelo módulo `openMeteo.ts`.
 
 **Referência no PRD:** seções 2.1, 3.3–3.4 e 4.1–4.3.
 
