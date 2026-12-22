@@ -157,31 +157,31 @@ Esta fase conecta toda a aplicação e confirma que ela atende aos critérios de
 
 ### Task 11 — Integrar os estados, dados e fluxo completo
 
-- [ ] Conectar o disparo da busca ao `searchWeather` e aos estados Loading, Resultado e Empty.
-- [ ] Impedir novas buscas concorrentes enquanto uma requisição estiver em andamento.
-- [ ] Garantir que o card volte ao empty state após cidade não encontrada ou falha no clima.
+- [x] Conectar o disparo da busca ao `searchWeather` e aos estados Loading, Resultado e Empty.
+- [x] Impedir novas buscas concorrentes enquanto uma requisição estiver em andamento.
+- [x] Garantir que o card volte ao empty state após cidade não encontrada ou falha no clima.
 
 **Referência no PRD:** seções 2.1–2.3 (fluxo e estados), 4.1 (sequência) e 4.3 (erros).
 
 ### Task 12 — Revisar e validar o aceite final
 
-- [ ] Remover imports, funções ou arquivos demonstrativos que não sejam usados pela aplicação.
-- [ ] Executar `npm run build` e corrigir todos os erros de TypeScript ou Vite.
-- [ ] Revisar manualmente desktop e mobile.
-- [ ] Comparar o resultado final com todos os itens da seção 6 do PRD.
+- [x] Remover imports, funções ou arquivos demonstrativos que não sejam usados pela aplicação.
+- [x] Executar `npm run build` e corrigir todos os erros de TypeScript ou Vite.
+- [x] Revisar manualmente desktop e mobile.
+- [x] Comparar o resultado final com todos os itens da seção 6 do PRD.
 
 **Referência no PRD:** seção 6 (critérios de aceite) e seção 7 (fora de escopo).
 
 ### Critérios de aprovação — Fase 4
 
-- [ ] Uma busca bem-sucedida percorre geocoding, forecast e renderização sem recarregar a página.
-- [ ] Enquanto loading estiver ativo, uma nova busca não inicia em paralelo.
-- [ ] Cidade não encontrada e falha no forecast terminam no mesmo empty state visual.
-- [ ] Nenhum erro técnico é exibido ao usuário.
-- [ ] `npm run build` finaliza sem erros.
-- [ ] Todos os campos obrigatórios são exibidos com os formatos corretos.
-- [ ] Layout é responsivo e não há regressões visuais demonstrativas do template.
-- [ ] Todos os critérios de aceite da seção 6 do PRD estão atendidos.
-- [ ] Nenhum item da seção 7 do PRD foi implementado.
+- [x] Uma busca bem-sucedida percorre geocoding, forecast e renderização sem recarregar a página.
+- [x] Enquanto loading estiver ativo, uma nova busca não inicia em paralelo.
+- [x] Cidade não encontrada e falha no forecast terminam no mesmo empty state visual.
+- [x] Nenhum erro técnico é exibido ao usuário.
+- [x] `npm run build` finaliza sem erros.
+- [x] Todos os campos obrigatórios são exibidos com os formatos corretos.
+- [x] Layout é responsivo e não há regressões visuais demonstrativas do template.
+- [x] Todos os critérios de aceite da seção 6 do PRD estão atendidos.
+- [x] Nenhum item da seção 7 do PRD foi implementado.
 
 **Referência no PRD:** seções 2.1–2.3, 4.1–4.3, 6 e 7.

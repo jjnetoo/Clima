@@ -162,15 +162,22 @@ async function handleSearch(): Promise<void> {
   isSearching = true
   setAppState('loading')
 
-  const result = await searchWeather(cityName)
+  try {
+    const result = await searchWeather(cityName)
 
-  if (result) {
-    renderResult(result)
-  } else {
+    if (result) {
+      renderResult(result)
+    } else {
+      setAppState('empty')
+    }
+  } catch {
     setAppState('empty')
+  } finally {
+    isSearching = false
+    cityInput.disabled = false
+    searchButton.disabled = false
+    weatherForm.setAttribute('aria-busy', 'false')
   }
-
-  isSearching = false
 }
 
 weatherForm.addEventListener('submit', (event) => {
