@@ -100,52 +100,52 @@ Esta fase cria a experiência visual do usuário e a apresentação dos dados ob
 
 ### Task 7 — Criar a interface de busca e os estados vazios
 
-- [ ] Substituir o template por uma estrutura HTML gerada pela aplicação com área de busca e card principal.
-- [ ] Implementar validação de campo vazio com trim antes da busca.
-- [ ] Implementar disparo por Enter e clique no botão.
-- [ ] Implementar os estados Empty e Loading conforme o PRD.
+- [x] Substituir o template por uma estrutura HTML gerada pela aplicação com área de busca e card principal.
+- [x] Implementar validação de campo vazio com trim antes da busca.
+- [x] Implementar disparo por Enter e clique no botão.
+- [x] Implementar os estados Empty e Loading conforme o PRD.
 
 **Referência no PRD:** seções 2.1–2.3 (fluxo e estados) e 5.5–5.6 (empty/loading).
 
 ### Task 8 — Renderizar a sidebar do resultado
 
-- [ ] Renderizar temperatura, cidade/país, data atual, dia/noite e condição do tempo no lado esquerdo do card.
-- [ ] Formatar a data em português no timezone da cidade.
-- [ ] Exibir sol para dia e lua para noite, junto com o texto correspondente.
+- [x] Renderizar temperatura, cidade/país, data atual, dia/noite e condição do tempo no lado esquerdo do card.
+- [x] Formatar a data em português no timezone da cidade.
+- [x] Exibir sol para dia e lua para noite, junto com o texto correspondente.
 
 **Referência no PRD:** seções 2.4 (sidebar), 2.5 (weather code), 4.4 (formatação de data) e 5.3 (sidebar).
 
 ### Task 9 — Renderizar os dados da área principal
 
-- [ ] Renderizar umidade relativa, temperatura aparente, probabilidade de precipitação e vento no lado direito do card.
-- [ ] Usar as unidades fornecidas por `current_units` em cada campo.
-- [ ] Converter a direção do vento para cardinal e juntar graus, cardinal e velocidade no formato definido.
+- [x] Renderizar umidade relativa, temperatura aparente, probabilidade de precipitação e vento no lado direito do card.
+- [x] Usar as unidades fornecidas por `current_units` em cada campo.
+- [x] Converter a direção do vento para cardinal e juntar graus, cardinal e velocidade no formato definido.
 
 **Referência no PRD:** seções 2.4 (área principal), 2.6 (direção do vento) e 5.4 (área principal).
 
 ### Task 10 — Aplicar o layout visual e responsividade
 
-- [ ] Recriar o visual do aplicativo em `src/style.css` conforme a paleta, superfícies e tipografia do PRD.
-- [ ] Posicionar a busca acima do card, centralizada e sem background próprio.
-- [ ] Implementar layout lado a lado no desktop e empilhado no mobile.
-- [ ] Garantir card centralizado, branco, arredondado e com `max-width: 800px`.
+- [x] Recriar o visual do aplicativo em `src/style.css` conforme a paleta, superfícies e tipografia do PRD.
+- [x] Posicionar a busca acima do card, centralizada e sem background próprio.
+- [x] Implementar layout lado a lado no desktop e empilhado no mobile.
+- [x] Garantir card centralizado, branco, arredondado e com `max-width: 800px`.
 
 **Referência no PRD:** seções 5.1–5.8 (layout, cores, conteúdo e responsividade).
 
 ### Critérios de aprovação — Fase 3
 
-- [ ] Espaços antes e depois do nome são removidos antes da busca.
-- [ ] Campo vazio não chama o serviço; Enter e botão iniciam a mesma busca.
-- [ ] O primeiro acesso exibe o empty state.
-- [ ] Loading é visível e o campo/botão ficam desabilitados ou apresentam feedback durante a busca.
-- [ ] Falhas e cidades não encontradas retornam ao mesmo empty state.
-- [ ] Temperatura, cidade/país, data, dia/noite e condição são exibidos na sidebar.
-- [ ] A data usa `Intl.DateTimeFormat`, locale `pt-BR` e o timezone da cidade.
-- [ ] Umidade, sensação térmica, precipitação e vento são exibidos com suas unidades.
-- [ ] Vento exibe velocidade, graus e direção cardinal no formato do PRD.
-- [ ] Página usa fundo cinza escuro e card branco, arredondado e centralizado.
-- [ ] O card possui `max-width: 800px`.
-- [ ] Sidebar e área principal ficam lado a lado acima de aproximadamente `768px` e empilhadas em larguras menores ou iguais.
+- [x] Espaços antes e depois do nome são removidos antes da busca.
+- [x] Campo vazio não chama o serviço; Enter e botão iniciam a mesma busca.
+- [x] O primeiro acesso exibe o empty state.
+- [x] Loading é visível e o campo/botão ficam desabilitados ou apresentam feedback durante a busca.
+- [x] Falhas e cidades não encontradas retornam ao mesmo empty state.
+- [x] Temperatura, cidade/país, data, dia/noite e condição são exibidos na sidebar.
+- [x] A data usa `Intl.DateTimeFormat`, locale `pt-BR` e o timezone da cidade.
+- [x] Umidade, sensação térmica, precipitação e vento são exibidos com suas unidades.
+- [x] Vento exibe velocidade, graus e direção cardinal no formato do PRD.
+- [x] Página usa fundo cinza escuro e card branco, arredondado e centralizado.
+- [x] O card possui `max-width: 800px`.
+- [x] Sidebar e área principal ficam lado a lado acima de aproximadamente `768px` e empilhadas em larguras menores ou iguais.
 
 **Referência no PRD:** seções 2.4–2.6, 5.1–5.8 e 4.4.
 
