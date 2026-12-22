@@ -13,37 +13,37 @@ Esta fase prepara a estrutura do projeto e os componentes compartilhados que ser
 
 ### Task 1 — Preparar a estrutura base
 
-- [ ] Criar a estrutura sugerida pelo PRD, com `src/services/openMeteo.ts`, `src/utils/weatherCode.ts`, `src/utils/windDirection.ts` e `src/types/weather.ts`.
-- [ ] Remover o conteúdo inicial do template Vite que não pertence ao aplicativo.
-- [ ] Configurar o título e o idioma da página em `index.html`.
+- [×] Criar a estrutura sugerida pelo PRD, com `src/services/openMeteo.ts`, `src/utils/weatherCode.ts`, `src/utils/windDirection.ts` e `src/types/weather.ts`.
+- [×] Remover o conteúdo inicial do template Vite que não pertence ao aplicativo.
+- [×] Configurar o título e o idioma da página em `index.html`.
 
 **Referência no PRD:** seções 3.5 (estrutura de arquivos) e 4.5 (TypeScript).
 
 ### Task 2 — Criar os tipos TypeScript
 
-- [ ] Definir em `src/types/weather.ts` interfaces para respostas de geocoding, forecast, unidades, dados combinados e dados necessários pela UI.
-- [ ] Garantir que todas as interfaces usadas pela API e pela aplicação tenham tipagem explícita.
-- [ ] Não utilizar `any` no código novo.
+- [×] Definir em `src/types/weather.ts` interfaces para respostas de geocoding, forecast, unidades, dados combinados e dados necessários pela UI.
+- [×] Garantir que todas as interfaces usadas pela API e pela aplicação tenham tipagem explícita.
+- [×] Não utilizar `any` no código novo.
 
 **Referência no PRD:** seções 3.3 (campos da API), 3.4 (tipagem) e 4.5 (TypeScript).
 
 ### Task 3 — Implementar os utilitários de clima
 
-- [ ] Criar em `src/utils/weatherCode.ts` o mapeamento completo de WMO para descrição em português.
-- [ ] Criar em `src/utils/windDirection.ts` a conversão de graus em direção cardinal.
-- [ ] Fazer ambos os utilitários tratarem códigos ou valores fora dos intervalos esperados.
+- [×] Criar em `src/utils/weatherCode.ts` o mapeamento completo de WMO para descrição em português.
+- [×] Criar em `src/utils/windDirection.ts` a conversão de graus em direção cardinal.
+- [×] Fazer ambos os utilitários tratarem códigos ou valores fora dos intervalos esperados.
 
 **Referência no PRD:** seções 2.5 (mapeamento WMO) e 2.6 (direção cardinal).
 
 ### Critérios de aprovação — Fase 1
 
-- [ ] Os arquivos e diretórios da estrutura base existem.
-- [ ] `main.ts`, `index.html` e `style.css` não apresentam mais o conteúdo demonstrativo do Vite.
-- [ ] O projeto compila em strict mode com as interfaces disponíveis.
-- [ ] Não há uso de `any` nos arquivos novos da aplicação.
-- [ ] Todos os grupos de weather codes da tabela do PRD são mapeados corretamente.
-- [ ] Códigos não mapeados retornam uma descrição genérica em português.
-- [ ] Graus válidos são convertidos para as cardinais do PRD e valores inválidos têm fallback seguro.
+- [×] Os arquivos e diretórios da estrutura base existem.
+- [×] `main.ts`, `index.html` e `style.css` não apresentam mais o conteúdo demonstrativo do Vite.
+- [×] O projeto compila em strict mode com as interfaces disponíveis.
+- [×] Não há uso de `any` nos arquivos novos da aplicação.
+- [×] Todos os grupos de weather codes da tabela do PRD são mapeados corretamente.
+- [×] Códigos não mapeados retornam uma descrição genérica em português.
+- [×] Graus válidos são convertidos para as cardinais do PRD e valores inválidos têm fallback seguro.
 
 **Referência no PRD:** seções 2.5, 2.6, 3.3–3.5 e 4.5.
 
