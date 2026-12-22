@@ -1,7 +1,7 @@
 :root {
   font-family: system-ui, -apple-system, sans-serif;
-  color: #1a1a2e;
-  background: #1a1a2e;
+  color: #3a291f;
+  background: #2f241d;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -35,7 +35,7 @@ body {
   display: grid;
   place-items: start center;
   padding: 48px 16px;
-  background: #1a1a2e;
+  background: #2f241d;
 }
 
 .weather-app {
@@ -58,19 +58,19 @@ body {
   min-width: 0;
   height: 48px;
   padding: 0 16px;
-  border: 1px solid #4b4b67;
+  border: 1px solid #71584a;
   border-radius: 8px;
-  color: #fff;
-  background: #252540;
+  color: #fffaf5;
+  background: #44362e;
   font: inherit;
 }
 
 .search input::placeholder {
-  color: #c7c7d9;
+  color: #d8c3b3;
 }
 
 .search input:focus {
-  outline: 2px solid #a9a9d1;
+  outline: 2px solid #c67955;
   outline-offset: 2px;
 }
 
@@ -83,8 +83,8 @@ body {
   padding: 0 20px;
   border: 0;
   border-radius: 8px;
-  color: #fff;
-  background: #5d5db2;
+  color: #fffaf5;
+  background: #a85d3d;
   font: inherit;
   font-weight: 700;
   cursor: pointer;
@@ -99,8 +99,8 @@ body {
   width: min(800px, 100%);
   min-height: 360px;
   border-radius: 16px;
-  background: #fff;
-  color: #1a1a2e;
+  background: #fffaf5;
+  color: #3a291f;
   box-shadow: 0 16px 40px rgb(0 0 0 / 20%);
   overflow: hidden;
   display: grid;
@@ -116,7 +116,7 @@ body {
   align-items: center;
   justify-content: center;
   gap: 12px;
-  color: #62627a;
+  color: #806858;
   text-align: center;
 }
 
@@ -134,8 +134,8 @@ body {
 .spinner {
   width: 48px;
   height: 48px;
-  border: 5px solid #dedee9;
-  border-top-color: #5d5db2;
+  border: 5px solid #ead9cc;
+  border-top-color: #a85d3d;
   border-radius: 50%;
   animation: spin 0.8s linear infinite;
 }
@@ -149,8 +149,8 @@ body {
 .weather-sidebar {
   min-width: 0;
   padding: 32px;
-  background: #f1f1f7;
-  border-right: 1px solid #e5e5ee;
+  background: #eddbc9;
+  border-right: 1px solid #dcc5ad;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -175,7 +175,7 @@ body {
 }
 
 .current-date {
-  color: #62627a;
+  color: #806858;
   text-transform: capitalize;
 }
 
@@ -210,13 +210,13 @@ body {
   justify-content: center;
   gap: 8px;
   padding: 16px;
-  border: 1px solid #e5e5ee;
+  border: 1px solid #e7d3c2;
   border-radius: 12px;
-  background: #fafafd;
+  background: #fffaf5;
 }
 
 .detail-label {
-  color: #62627a;
+  color: #806858;
   font-size: 14px;
 }
 
@@ -244,7 +244,7 @@ body {
 
   .weather-sidebar {
     border-right: 0;
-    border-bottom: 1px solid #e5e5ee;
+    border-bottom: 1px solid #dcc5ad;
   }
 
   .temperature {
