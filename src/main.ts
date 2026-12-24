@@ -13,6 +13,15 @@ if (!app) {
 }
 
 app.innerHTML = `
+  <button
+    class="theme-toggle"
+    id="theme-toggle"
+    type="button"
+    aria-label="Ativar tema claro"
+    title="Ativar tema claro"
+  >
+    <span class="theme-toggle-icon" aria-hidden="true">☾</span>
+  </button>
   <main class="weather-app">
     <h1 class="app-title">Breeze</h1>
     <form class="search" id="weather-search" autocomplete="off">
@@ -41,8 +50,9 @@ const form = document.querySelector<HTMLFormElement>('#weather-search')
 const input = document.querySelector<HTMLInputElement>('#city-input')
 const button = document.querySelector<HTMLButtonElement>('#search-button')
 const weatherCard = document.querySelector<HTMLElement>('#weather-card')
+const themeToggle = document.querySelector<HTMLButtonElement>('#theme-toggle')
 
-if (!form || !input || !button || !weatherCard) {
+if (!form || !input || !button || !weatherCard || !themeToggle) {
   throw new Error('Estrutura da interface não encontrada.')
 }
 
@@ -50,6 +60,28 @@ const weatherForm = form
 const cityInput = input
 const searchButton = button
 const weatherCardElement = weatherCard
+const themeToggleButton = themeToggle
+const themeToggleIcon = themeToggleButton.querySelector<HTMLElement>('.theme-toggle-icon')
+
+if (!themeToggleIcon) {
+  throw new Error('Ícone do botão de tema não encontrado.')
+}
+
+const themeToggleIconElement = themeToggleIcon
+
+function setTheme(theme: 'light' | 'dark'): void {
+  document.documentElement.dataset.theme = theme
+  const nextTheme = theme === 'dark' ? 'light' : 'dark'
+  themeToggleButton.setAttribute('aria-label', `Ativar tema ${nextTheme === 'light' ? 'claro' : 'escuro'}`)
+  themeToggleButton.title = `Ativar tema ${nextTheme === 'light' ? 'claro' : 'escuro'}`
+  themeToggleIconElement.textContent = theme === 'dark' ? '☾' : '☀'
+}
+
+setTheme('dark')
+themeToggleButton.addEventListener('click', () => {
+  const isDark = document.documentElement.dataset.theme !== 'light'
+  setTheme(isDark ? 'light' : 'dark')
+})
 
 let isSearching = false
 

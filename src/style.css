@@ -1,7 +1,47 @@
 :root {
+  --page: #171717;
+  --page-glow: rgb(184 154 90 / 15%);
+  --surface: #fafafa;
+  --surface-muted: #e7e7e7;
+  --surface-detail: #f3f3f3;
+  --text: #202020;
+  --text-muted: #666;
+  --border: #d3d3d3;
+  --gold: #b89a5a;
+  --title-color: #d2bd86;
+  --input-surface: #303030;
+  --input-text: #f5f5f5;
+  --input-placeholder: #bdbdbd;
+  --input-border: #565656;
+  --action-surface: #444;
+  --action-text: #fff;
+  --spinner-track: #dedede;
+}
+
+:root[data-theme='light'] {
+  --page: #efede8;
+  --page-glow: rgb(184 154 90 / 22%);
+  --surface: #fff;
+  --surface-muted: #e8e6e1;
+  --surface-detail: #f7f6f3;
+  --text: #202020;
+  --text-muted: #626262;
+  --border: #d5d2cb;
+  --gold: #9c7a32;
+  --title-color: #7d632e;
+  --input-surface: #fff;
+  --input-text: #202020;
+  --input-placeholder: #737373;
+  --input-border: #c9c5bb;
+  --action-surface: #333;
+  --action-text: #fff;
+  --spinner-track: #dedbd4;
+}
+
+:root {
   font-family: system-ui, -apple-system, sans-serif;
-  color: #3a291f;
-  background: #2f241d;
+  color: var(--text);
+  background: var(--page);
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -35,7 +75,43 @@ body {
   display: grid;
   place-items: start center;
   padding: 88px 16px 48px;
-  background: #2f241d;
+  background:
+    radial-gradient(ellipse at 50% 0%, var(--page-glow), transparent 48%),
+    var(--page);
+  transition: background-color 180ms ease;
+}
+
+.theme-toggle {
+  position: fixed;
+  z-index: 10;
+  top: 20px;
+  right: 20px;
+  width: 46px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  color: var(--text);
+  background: var(--surface);
+  box-shadow: 0 4px 14px rgb(0 0 0 / 18%);
+  font: inherit;
+  cursor: pointer;
+  transition: color 180ms ease, background-color 180ms ease, transform 180ms ease;
+}
+
+.theme-toggle:hover {
+  transform: translateY(-2px);
+}
+
+.theme-toggle:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+
+.theme-toggle-icon {
+  font-size: 25px;
+  line-height: 1;
 }
 
 .weather-app {
@@ -48,14 +124,14 @@ body {
 
 .app-title {
   margin: 0 0 4px;
-  color: #dca56f;
+  color: var(--title-color);
   font-family: Georgia, 'Times New Roman', serif;
   font-size: clamp(52px, 8vw, 76px);
   line-height: 0.95;
   font-weight: 800;
   letter-spacing: 2px;
   text-align: center;
-  text-shadow: 0 4px 18px rgb(220 165 111 / 18%);
+  text-shadow: 0 4px 18px var(--page-glow);
 }
 
 .search {
@@ -70,19 +146,19 @@ body {
   min-width: 0;
   height: 48px;
   padding: 0 16px;
-  border: 1px solid #71584a;
+  border: 1px solid var(--input-border);
   border-radius: 8px;
-  color: #fffaf5;
-  background: #44362e;
+  color: var(--input-text);
+  background: var(--input-surface);
   font: inherit;
 }
 
 .search input::placeholder {
-  color: #d8c3b3;
+  color: var(--input-placeholder);
 }
 
 .search input:focus {
-  outline: 2px solid #c67955;
+  outline: 2px solid var(--gold);
   outline-offset: 2px;
 }
 
@@ -95,8 +171,8 @@ body {
   padding: 0 20px;
   border: 0;
   border-radius: 8px;
-  color: #fffaf5;
-  background: #a85d3d;
+  color: var(--action-text);
+  background: var(--action-surface);
   font: inherit;
   font-weight: 700;
   cursor: pointer;
@@ -111,8 +187,8 @@ body {
   width: min(800px, 100%);
   min-height: 360px;
   border-radius: 16px;
-  background: #fffaf5;
-  color: #3a291f;
+  background: var(--surface);
+  color: var(--text);
   box-shadow: 0 16px 40px rgb(0 0 0 / 20%);
   overflow: hidden;
   display: grid;
@@ -128,7 +204,7 @@ body {
   align-items: center;
   justify-content: center;
   gap: 12px;
-  color: #806858;
+  color: var(--text-muted);
   text-align: center;
 }
 
@@ -146,8 +222,8 @@ body {
 .spinner {
   width: 48px;
   height: 48px;
-  border: 5px solid #ead9cc;
-  border-top-color: #a85d3d;
+  border: 5px solid var(--spinner-track);
+  border-top-color: var(--gold);
   border-radius: 50%;
   animation: spin 0.8s linear infinite;
 }
@@ -161,8 +237,8 @@ body {
 .weather-sidebar {
   min-width: 0;
   padding: 32px;
-  background: #eddbc9;
-  border-right: 1px solid #dcc5ad;
+  background: var(--surface-muted);
+  border-right: 1px solid var(--border);
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -187,7 +263,7 @@ body {
 }
 
 .current-date {
-  color: #806858;
+  color: var(--text-muted);
   text-transform: capitalize;
 }
 
@@ -222,13 +298,13 @@ body {
   justify-content: center;
   gap: 8px;
   padding: 16px;
-  border: 1px solid #e7d3c2;
+  border: 1px solid var(--border);
   border-radius: 12px;
-  background: #fffaf5;
+  background: var(--surface-detail);
 }
 
 .detail-label {
-  color: #806858;
+  color: var(--text-muted);
   font-size: 14px;
 }
 
@@ -240,6 +316,15 @@ body {
 @media (max-width: 768px) {
   #app {
     padding: 56px 16px 24px;
+  }
+
+  @media (max-width: 480px) {
+    .theme-toggle {
+      top: 12px;
+      right: 12px;
+      width: 42px;
+      height: 42px;
+    }
   }
 
   .search {
@@ -256,7 +341,7 @@ body {
 
   .weather-sidebar {
     border-right: 0;
-    border-bottom: 1px solid #dcc5ad;
+    border-bottom: 1px solid var(--border);
   }
 
   .temperature {
