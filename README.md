@@ -62,5 +62,17 @@ Em **Settings → Pages**, selecione **GitHub Actions** como origem de publicaç
 ```
 
 
-##Visual da landing page
+##Visuais da landing page
+
 <img width="1918" height="991" alt="image" src="https://github.com/user-attachments/assets/bef75d2f-e5b4-4bf4-ad03-74b01852c68a" />
+
+Claro
+
+<img width="1918" height="992" alt="image" src="https://github.com/user-attachments/assets/059d9ba6-6a42-46bc-ac42-53923226fb4b" />
+
+Escuro
+
+<img width="1919" height="994" alt="image" src="https://github.com/user-attachments/assets/1ea84a76-d948-4aed-8a5c-d21a21f88ed4" />
+
+
+
