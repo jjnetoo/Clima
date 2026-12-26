@@ -60,3 +60,7 @@ Em **Settings → Pages**, selecione **GitHub Actions** como origem de publicaç
 ├── index.html
 └── vite.config.ts
 ```
+
+
+##Visual da landing page
+<img width="1918" height="991" alt="image" src="https://github.com/user-attachments/assets/bef75d2f-e5b4-4bf4-ad03-74b01852c68a" />
